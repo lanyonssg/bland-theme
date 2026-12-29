@@ -1,0 +1,3 @@
+# Plugins this theme needs. Sites that use the theme get them too.
+plugins:
+  - https://github.com/lanyonssg/code-highlighter.git

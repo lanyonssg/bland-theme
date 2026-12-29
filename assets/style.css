@@ -6,6 +6,11 @@
   --line: #ddd;
   --link: #0645ad;
   --code-background: #f5f5f5;
+  --code-comment: #5f6368;
+  --code-keyword: #a0208c;
+  --code-string: #1a6b2f;
+  --code-number: #9a4a00;
+  --code-name: #0b57a4;
   --width: 42rem;
 }
 
@@ -110,3 +115,11 @@ th, td {
   border: 1px solid var(--line);
   text-align: left;
 }
+
+/* Highlighted code: code-highlighter marks each part with a short class name */
+
+.highlight :is(.c, .c1, .cm, .ch, .cp) { color: var(--code-comment); }
+.highlight :is(.k, .kc, .kd, .kn, .kr, .kt, .ow) { color: var(--code-keyword); }
+.highlight :is(.s, .s1, .s2, .sa, .sb, .sd, .se, .sh, .sr, .gi) { color: var(--code-string); }
+.highlight :is(.m, .mi, .mf, .mh, .gd) { color: var(--code-number); }
+.highlight :is(.nf, .nc, .nn, .nt, .nd, .nb, .na, .nv) { color: var(--code-name); }
