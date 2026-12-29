@@ -1,0 +1,11 @@
+---
+layout: default
+---
+{%- comment -%}
+  A page with its title as a heading. The `layout: default` above means the
+  result of this file becomes `content` in default.html.
+{%- endcomment -%}
+<article>
+<h1>{{ page.title | escape }}</h1>
+{{ content }}
+</article>
