@@ -1,5 +1,5 @@
 <header>
-  <a class="site-name" href="/">{{ site.name | escape }}</a>
+  <a class="site-name" href="/">{{ site.name | default: "Home" | escape }}</a>
   <nav>
     {%- comment -%}
       Every page with a title is listed, except the home page and pages with

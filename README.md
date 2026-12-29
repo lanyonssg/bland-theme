@@ -11,9 +11,12 @@ In your site's `_config.yml`:
 ```yaml
 name: My site
 theme: https://github.com/lanyonssg/bland-theme.git
+plugins:
+  - https://github.com/lanyonssg/markdown-mistune.git
 ```
 
-Then give each page a layout in its front matter:
+Markdown pages use the `default` layout unless they set another one. To show a
+page's title as its heading, use `page`:
 
 ```yaml
 ---
@@ -38,7 +41,7 @@ ignores everything else, including this README.
 
 ## Settings
 
-All are optional except `name` and `title`.
+All are optional. Without a `name`, the header link says "Home".
 
 | In `_config.yml` | |
 | --- | --- |
