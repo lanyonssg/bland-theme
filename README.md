@@ -35,9 +35,24 @@ layout: page
 | `_includes/header.html` | The site name, and links built from `site.pages` |
 | `_includes/footer.html` | The footer |
 | `assets/style.css` | All of the styling, with colours and width at the top |
+| `_config.yml` | The plugins the theme needs |
 
-Lanyon only takes `_layouts/`, `_includes/` and `assets/` from a theme and
-ignores everything else, including this README.
+Lanyon only takes `_layouts/`, `_includes/`, `assets/` and the `plugins` in
+`_config.yml` from a theme. It ignores everything else, including this README.
+
+## Code blocks
+
+The theme brings in
+[code-highlighter](https://github.com/lanyonssg/code-highlighter), so a code
+block that names its language is coloured:
+
+````markdown
+```python
+print("Hello")
+```
+````
+
+The colours are the `--code-` ones at the top of `assets/style.css`.
 
 ## Settings
 
