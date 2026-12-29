@@ -1,0 +1,15 @@
+{%- comment -%}
+  The outer shell of every page. A page uses it with `layout: default` in its
+  front matter, and `content` below is that page after rendering.
+{%- endcomment -%}
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+{% include "head.html" %}
+<body>
+{% include "header.html" %}
+<main>
+{{ content }}
+</main>
+{% include "footer.html" %}
+</body>
+</html>
