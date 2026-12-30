@@ -2,7 +2,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>
-    {%- if page.url == "/" -%}
+    {%- if page.url == "/" or page.url == "/index.html" -%}
       {{ site.name | default: page.title | default: "Home" | escape }}
     {%- else -%}
       {{ page.title | default: page.name | escape }}{% if site.name %} - {{ site.name | escape }}{% endif %}
