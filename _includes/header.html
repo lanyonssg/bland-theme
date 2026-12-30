@@ -6,7 +6,7 @@
       `nav: false` in their front matter.
     {%- endcomment -%}
     {%- for p in site.pages %}
-    {%- if p.title and p.url != "/" and p.nav != false %}
+    {%- if p.title and p.url != "/" and p.url != "/index.html" and p.nav != false %}
     <a href="{{ p.url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title | escape }}</a>
     {%- endif %}
     {%- endfor %}
